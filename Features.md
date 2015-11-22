@@ -7,3 +7,13 @@
 |Hosted data storage|UNSUPPORTED|YES||
 |Automatically update|UNSUPPORTED|NO||
 |Life cycle|PARTLY|UNKNOWN|It seems that JIRA does not provide uninstalled event.|
+|Plugin information|YES|YES|Vendor, description, etc.|
+|Page|YES|YES||
+|Web Item|YES|YES||
+|Web Panel|YES|YES||
+|Web Section|YES|YES||
+|Webhook|UNSUPPORTED|YES|Server can register itself using Webhook API.
+|Daskboard items|UNSUPPORTED|YES||
+|Entity property|UNSUPPORTED|YES||
+|Project Admin Tab Panel|UNSUPPORTED|YES||
+|Reports|UNSUPPORTED|UNKNOWN||
