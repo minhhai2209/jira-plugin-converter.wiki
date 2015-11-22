@@ -17,3 +17,7 @@
 |Entity property|UNSUPPORTED|YES||
 |Project Admin Tab Panel|UNSUPPORTED|YES||
 |Reports|UNSUPPORTED|UNKNOWN||
+|Search Request View|UNSUPPORTED|YES||
+|Tab Panel|UNSUPPORTED|UNKNOWN||
+|Workflow Post Function|UNSUPPORTED|UNKNOWN||
+|JavaScript|UNTESTED|UNKNOWN||
