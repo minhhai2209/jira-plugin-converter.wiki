@@ -1,1 +1,1 @@
-Welcome to the jira-plugin-converter wiki!
+See [list of supported features](https://github.com/minhhai2209/jira-plugin-converter/wiki/Features).
